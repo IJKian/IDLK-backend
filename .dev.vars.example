@@ -1,0 +1,4 @@
+PESAPAL_CONSUMER_KEY=your_consumer_key_here
+PESAPAL_CONSUMER_SECRET=your_consumer_secret_here
+PESAPAL_BASE_URL=https://cybqa.pesapal.com/pesapalv3
+CORS_ORIGIN=http://localhost:3000
